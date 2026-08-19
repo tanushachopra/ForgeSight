@@ -1,0 +1,21 @@
+line,root_cause_category,occurrence_count,first_occurred,last_occurred,priority,capa_status,recommended_action
+Line-D (Spices),Manufacturing Defect,384,2023-01-10,2025-12-31,High,Open,Review assembly/sealing station settings and conduct process audit
+Line-A (Biscuits),Manufacturing Defect,380,2023-01-01,2025-12-25,High,Closed,Review assembly/sealing station settings and conduct process audit
+Line-C (Noodles),Manufacturing Defect,380,2023-01-01,2025-12-31,High,In Progress,Review assembly/sealing station settings and conduct process audit
+Line-E (Confectionery),Manufacturing Defect,370,2023-01-09,2025-12-29,High,Closed,Review assembly/sealing station settings and conduct process audit
+Line-B (Snacks),Manufacturing Defect,358,2023-01-02,2025-12-30,High,Closed,Review assembly/sealing station settings and conduct process audit
+Line-E (Confectionery),Material Issue,356,2023-01-01,2025-12-29,Medium,In Progress,Escalate to supplier quality team; tighten incoming material inspection
+Line-A (Biscuits),Material Issue,356,2023-01-05,2025-12-30,Medium,In Progress,Escalate to supplier quality team; tighten incoming material inspection
+Line-C (Noodles),Material Issue,352,2023-01-04,2025-12-28,Medium,Open,Escalate to supplier quality team; tighten incoming material inspection
+Line-D (Spices),Material Issue,344,2023-01-07,2025-12-30,Medium,Open,Escalate to supplier quality team; tighten incoming material inspection
+Line-B (Snacks),Material Issue,344,2023-01-02,2025-12-30,Medium,In Progress,Escalate to supplier quality team; tighten incoming material inspection
+Line-E (Confectionery),Machine Calibration,265,2023-01-04,2025-12-25,Medium,In Progress,Schedule immediate recalibration and add to preventive maintenance checklist
+Line-C (Noodles),Machine Calibration,258,2023-01-06,2025-12-28,Medium,Closed,Schedule immediate recalibration and add to preventive maintenance checklist
+Line-A (Biscuits),Machine Calibration,253,2023-01-11,2025-12-24,Low,Open,Schedule immediate recalibration and add to preventive maintenance checklist
+Line-D (Spices),Machine Calibration,242,2023-01-10,2025-12-22,Low,Open,Schedule immediate recalibration and add to preventive maintenance checklist
+Line-B (Snacks),Machine Calibration,235,2023-01-05,2025-12-25,Low,Open,Schedule immediate recalibration and add to preventive maintenance checklist
+Line-E (Confectionery),Operator Error,233,2023-01-03,2025-12-18,Low,Closed,Conduct refresher training and update SOP checklist for changeovers
+Line-C (Noodles),Operator Error,230,2023-01-09,2025-12-30,Low,Open,Conduct refresher training and update SOP checklist for changeovers
+Line-D (Spices),Operator Error,226,2023-01-05,2025-12-31,Low,Open,Conduct refresher training and update SOP checklist for changeovers
+Line-A (Biscuits),Operator Error,222,2023-01-07,2025-12-29,Low,Closed,Conduct refresher training and update SOP checklist for changeovers
+Line-B (Snacks),Operator Error,212,2023-01-02,2025-12-24,Low,Open,Conduct refresher training and update SOP checklist for changeovers
