@@ -5,6 +5,8 @@ manufacturing operations — built around the concepts an Assistant Manager
 (Manufacturing) role actually uses day to day: OEE, downtime root cause,
 cycle time, Six Sigma/SPC, and CAPA tracking.
 
+## Live Demo : https://forgesightoee.streamlit.app/
+
 ## What it does
 
 - **OEE Calculation** (classical formula: Availability × Performance ×
